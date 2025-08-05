@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Banking UI</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #80deea);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      padding: 20px;
+    }
+
+    .bank-container {
+      background: rgb(248, 4, 207);
+      border-radius: 16px;
+      padding: 2rem;
+      max-width: 400px;
+      width: 100%;
+      box-shadow: 0 4px 15px rgba(231, 150, 218, 0.1);
+      text-align: center;
+    }
+
+    .balance-card {
+      background-color: #e399c7;
+      color: #c841ca;
+      border-radius: 12px;
+      padding: 1.5rem;
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+      font-weight: bold;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      flex: 1 1 45%;
+      padding: 0.75rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn-deposit {
+      background-color: #c91baf;
+      color: white;
+    }
+
+    .btn-deposit:hover {
+      background-color: #f1218c;
+    }
+
+    .btn-withdraw {
+      background-color: #e6a5d7;
+      color: rgb(246, 230, 241);
+    }
+
+    .btn-withdraw:hover {
+      background-color: #e57ac7;
+    }
+
+    @media (max-width: 500px) {
+      .btn-group {
+        flex-direction: column;
+      }
+
+      .btn {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bank-container">
+    <div class="balance-card">
+      Balance: ₹10,000.00
+    </div>
+  <div class="btn-group">
+    <button type="button" class="btn btn-deposit" aria-label="Deposit money">Deposit</button>
+    <button type="button" class="btn btn-withdraw" aria-label="Withdraw money">Withdraw</button>
+
+  </div>
+  </div>
+</body>
+</html>
